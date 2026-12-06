@@ -1,0 +1,8 @@
+ma_loi,ten_loi,ma_tram_phat_sinh,muc_do,huong_xu_ly
+L-01,"Bột sai nhiệt độ, sai công thức",T1,nặng,hủy mẻ
+L-02,Viên bột sai khối lượng,T2,nhẹ,chia lại
+L-03,Tạo hình méo,T2,nhẹ,cuộn lại
+L-04,"Ủ quá thời gian, bánh xẹp",T3,nặng,hủy
+L-05,"Bánh cháy, sống ruột",T4,nặng,hủy
+L-06,Màu vỏ không đều,T4,nhẹ,bán hạ loại
+L-07,"Túi hở, in sai date",T5,nhẹ,đóng gói lại
