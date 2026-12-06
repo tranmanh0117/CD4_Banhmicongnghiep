@@ -1,0 +1,6 @@
+ma_san_pham,ma_tram,dac_tinh,gia_tri_danh_nghia,dung_sai_duoi,dung_sai_tren,don_vi,phuong_phap,tan_suat
+SP-001,T1,Nhiệt độ khối bột sau trộn,26,-1,1,°C,Nhiệt kế que,mỗi mẻ
+SP-001,T2,Khối lượng viên bột,90,-3,3,g,Cân điện tử,1/50 chiếc
+SP-001,T3,Thời gian ủ,60,-5,5,phút,Đồng hồ tủ ủ,mỗi mẻ
+SP-001,T4,Nhiệt độ lõi sau nướng,95,0,5,°C,Nhiệt kế que,mỗi mẻ
+SP-001,T5,Hạn sử dụng in trên túi,0,0,0,lỗi,Quan sát,100%
