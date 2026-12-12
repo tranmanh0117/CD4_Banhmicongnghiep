@@ -6,8 +6,12 @@ from services.common import minutes_between, to_dt
 
 
 def record_downtime(ma_tb, bat_dau, ket_thuc, ma_nguyen_nhan, ma_lsx=None, ghi_chu=None):
-    # TODO Buổi 4: viết hàm record_downtime theo danh mục hàm (Bước 5, mục 4).
-    raise NotImplementedError("TODO Buổi 4: record_downtime")
+    if to_dt(ket_thuc) <= to_dt(bat_dau):
+        raise ValueError("Thời điểm kết thúc dừng máy phải sau thời điểm bắt đầu")
+    return execute("""INSERT INTO dung_may (ma_tb, ma_lsx, thoi_diem_bat_dau, thoi_diem_ket_thuc,
+                      ma_nguyen_nhan, ghi_chu) VALUES (?,?,?,?,?,?)""",
+                   (ma_tb, ma_lsx, bat_dau, ket_thuc, ma_nguyen_nhan, ghi_chu))
+
 
 
 def downtime_summary():
