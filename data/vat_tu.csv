@@ -1,7 +1,7 @@
 ma_vat_tu,ten_vat_tu,loai,don_vi,ma_ncc_chinh,ton_toi_thieu,don_gia_vnd,nguon_tham_khao
-VT-001,Bột mì số 11,nguyên liệu,kg,NCC-01,300,,Nhóm tự tìm bảng giá
-VT-002,"Men khô, phụ gia",tiêu hao,kg,NCC-02,10,,Nhóm tự tìm bảng giá
-VT-003,Túi đựng bánh in date,bao bì,chiếc,NCC-03,2000,,Nhóm tự tìm bảng giá
-VT-004,Khay giấy lót,bao bì,chiếc,NCC-03,500,,Nhóm tự tìm bảng giá
-VT-005,Giấy nến lót khay nướng,tiêu hao,tờ,NCC-03,200,,Nhóm tự tìm bảng giá
-VT-006,Gioăng cửa lò dự phòng,tiêu hao,bộ,NCC-02,2,,Nhóm tự tìm bảng giá
+VT-001,Bột mì số 11,nguyên liệu,kg,NCC-01,300,30000,"Siêu Thị Ngành Bánh (dungculambanh.com.vn - CN Hà Nội, Bakers' Choice số 11 1kg)"
+VT-002,"Men khô, phụ gia",tiêu hao,kg,NCC-02,10,152000,"Siêu Thị Ngành Bánh (dungculambanh.com.vn - Men khô Saf-Instant 500g quy đổi ~152.000đ/kg)"
+VT-003,Túi đựng bánh in date,bao bì,chiếc,NCC-03,2000,350,"In Bao Bì Đức Phát (inbaobiducphat.vn - Túi giấy bánh mì SL 2.000: 280đ-350đ/túi)"
+VT-004,Khay giấy lót,bao bì,chiếc,NCC-03,500,350,"Xưởng To Kho Rộng (xuongto.vn - Giấy lót khay giá từ 350đ)"
+VT-005,Giấy nến lót khay nướng,tiêu hao,tờ,NCC-03,200,200,"Xưởng To Kho Rộng (xuongto.vn - Giấy nến thực phẩm giá từ 200đ)"
+VT-006,Gioăng cửa lò dự phòng,tiêu hao,bộ,NCC-02,2,250000,"nhà cung cấp phụ tùng lò nướng"
