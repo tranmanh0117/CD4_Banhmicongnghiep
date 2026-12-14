@@ -1,6 +1,6 @@
 ma_tb,ma_tram,ten_tb,hang_model,cong_suat_kw,chu_ky_bao_tri_gio,trang_thai,nguon_tham_khao
-TB-01,T1,Máy trộn bột 50 kg,(nhóm tra catalog),,400,sẵn sàng,
-TB-02,T2,"Máy chia bột, máy cuộn",(nhóm tra catalog),,400,sẵn sàng,
-TB-03,T3,Tủ ủ bột 32 khay,(nhóm tra catalog),,600,sẵn sàng,
-TB-04,T4,Lò nướng đối lưu 10 khay,(nhóm tra catalog),,500,sẵn sàng,
-TB-05,T5,"Giá làm nguội, máy đóng túi",(nhóm tra catalog),,800,sẵn sàng,
+TB-01,T1,Máy trộn bột 50 kg,Chanmag 50kg,5.25,400,sẵn sàng,"Máy Thực Phẩm Toàn Phát (maythucphamtoanphat.vn - Máy trộn bột 50kg Chanmag)"
+TB-02,T2,"Máy chia bột, máy cuộn",Máy chia bột tự động 36 phần (Viễn Đông),0.4,400,sẵn sàng,"Máy Viễn Đông (mayviendong.vn - Máy chia bột tự động 36 phần 400W)"
+TB-03,T3,Tủ ủ bột 32 khay,VD-TUB32 (Viễn Đông),4,600,sẵn sàng,"Máy Viễn Đông (mayviendong.vn - Tủ ủ bột 32 khay VD-TUB32, công suất 4kW)"
+TB-04,T4,Lò nướng đối lưu 10 khay,Southstar 10 khay,16,500,sẵn sàng,"Máy Viễn Đông (mayviendong.vn - Lò nướng bánh mì đối lưu 10 khay Southstar 16kW)"
+TB-05,T5,"Giá làm nguội, máy đóng túi",Máy hàn miệng túi liên tục Yamafuji FR-900,0.5,800,sẵn sàng,"Điện Máy Hải Minh (sieuthihaiminh.vn - Máy hàn miệng túi liên tục Yamafuji FR-900 500W)"
